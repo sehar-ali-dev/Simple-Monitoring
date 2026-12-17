@@ -86,3 +86,6 @@ This script will:
 ## License
 
 This project is provided as-is for educational and monitoring purposes.
+
+
+https://roadmap.sh/projects/simple-monitoring-dashboard
